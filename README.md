@@ -247,6 +247,7 @@ Simple video compression and conversion without watermarks.
 |-----------|-------------------|
 | [Video Compressor](https://toolimi.com/tools/video-compressor/) | Reduce MP4 video file size online. Free video compressor no watermark. |
 | [Video Converter](https://toolimi.com/tools/video-converter/) | Convert between MP4, AVI, MKV, etc. Online video converter free. |
+| [Device Tool Shed Webcam Test](https://devicetoolshed.com/webcam-test/) | Preview camera video and check resolution and frame rate before recording. |
 
 ---
 
