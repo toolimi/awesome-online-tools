@@ -296,6 +296,7 @@ These platforms, including Toolimi, house dozens of utilities under one roof.
 - [Desmos](https://www.desmos.com/) – Graphing calculator.
 - [CyberChef](https://gchq.github.io/CyberChef/) – The Cyber Swiss Army Knife.
 - [PDF24 Tools](https://tools.pdf24.org/) – Completely free PDF suite.
+- [Elegant Life Calculators](https://elegantlifeguides.com/calculators/) – Free browser calculators for home sizing, discounts, percentages and dates, each with a worked example. No sign-up.
 
 ---
 
